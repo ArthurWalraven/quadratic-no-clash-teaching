@@ -1,0 +1,13 @@
+# Lake dependencies and build outputs
+/.lake/
+
+# Compiled Lean modules
+*.olean
+*.olean.*
+*.ilean
+
+# Local editor and OS files
+/.idea/
+/.vscode/
+*.swp
+.DS_Store

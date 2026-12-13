@@ -1,0 +1,48 @@
+name = "NearQuadraticTeaching"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["NearQuadraticTeaching"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.0"
+
+[[lean_lib]]
+name = "NearQuadraticTeaching"
+
+[[lean_lib]]
+name = "TeachingOrders"
+
+[[lean_lib]]
+name = "UnlabeledCompression"
+
+[[lean_lib]]
+name = "MutualTests"
+
+[[lean_lib]]
+name = "StableLines"
+
+[[lean_lib]]
+name = "StableUnlabeled"
+
+[[lean_lib]]
+name = "StableAllInputs"
+
+[[lean_lib]]
+name = "GraphTeaching"
+
+[[lean_lib]]
+name = "ShortRecords"
+
+[[lean_lib]]
+name = "OrdinaryRecords"
+
+[[lean_lib]]
+name = "Quadratic"
