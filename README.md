@@ -2,6 +2,8 @@
 
 Fabricio Benevides, Arthur da Cunha, Allen Ibiapina, and Rafael Fernandes Moura
 
+The results are stated, without proofs, in the announcement [announcement.pdf](announcement.pdf).
+
 For every sufficiently large $d$, there is a finite binary concept class of VC dimension $d$ whose individual, minimum, recursive and no-clash teaching dimensions all equal the same number $r$, with $c d^2 \le r \le C d^2$ for absolute constants $c, C > 0$. Every stable sample compression scheme for this class has size at least $r$, while ordinary unlabeled sample compression has optimal size exactly $d$.
 
 The [Lean 4 proof](Quadratic.lean) is available here. The main theorem is `Quadratic.main`, which states `Quadratic.Goal`:
